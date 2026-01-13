@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Skin Grabber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Minecraft Skin Grabber</h1>
+    <p class="subtitle">Grab, preview, and download any Minecraft skin</p>
+
+    <input id="username" type="text" placeholder="Minecraft username">
+    <button onclick="getSkin()">Get Skin</button>
+
+    <div id="result" class="hidden">
+      <img id="skin" alt="Minecraft Skin">
+      <a id="download" download>
+        <button>Download Skin</button>
+      </a>
+    </div>
+
+    <p id="error"></p>
+    <div class="footer">Powered by kkingvrr.com</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
